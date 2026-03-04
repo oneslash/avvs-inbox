@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 96.5%;
+    --foreground: 222 19% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 19% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 19% 14%;
+    --primary: 222 16% 12%;
+    --primary-foreground: 0 0% 99%;
+    --secondary: 220 18% 93%;
+    --secondary-foreground: 222 19% 14%;
+    --muted: 220 16% 93.6%;
+    --muted-foreground: 218 9% 41%;
+    --accent: 220 18% 92%;
+    --accent-foreground: 222 19% 14%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 99%;
+    --border: 220 13% 87%;
+    --input: 220 14% 88%;
+    --ring: 214 86% 56%;
+    --radius: 0.5rem;
+    --sidebar-background: 220 14% 94.9%;
+    --sidebar-foreground: 220 10% 20%;
+    --sidebar-primary: 223 15% 15%;
+    --sidebar-primary-foreground: 0 0% 99%;
+    --sidebar-accent: 220 16% 90.5%;
+    --sidebar-accent-foreground: 222 19% 14%;
+    --sidebar-border: 220 12% 86%;
+    --sidebar-ring: 214 86% 56%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "SF Pro Text", "SF Pro Display", -apple-system, "Helvetica Neue",
+      "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  [data-tauri-drag-region] {
+    -webkit-app-region: drag;
+  }
+
+  [data-tauri-no-drag] {
+    -webkit-app-region: no-drag;
+  }
+}

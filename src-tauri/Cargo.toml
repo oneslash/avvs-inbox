@@ -1,0 +1,44 @@
+[package]
+name = "aws-msg"
+version = "0.1.0"
+description = "AWS Message Center desktop app"
+authors = ["sardo"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "tauri_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+aws-config = "1"
+aws-sdk-health = "1"
+aws-sdk-notifications = "1"
+aws-sdk-sts = "1"
+aws-sdk-support = "1"
+aws-smithy-types = "1"
+aws-types = "1"
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+configparser = "3"
+keyring = "3"
+parking_lot = "0.12"
+rand = "0.9"
+regex = "1"
+rusqlite = { version = "0.32", features = ["bundled-sqlcipher-vendored-openssl", "chrono"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+uuid = { version = "1", features = ["v4", "serde"] }
